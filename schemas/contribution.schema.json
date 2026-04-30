@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hipulse.ai/schemas/contribution.schema.json",
+  "title": "Pulse Contribution",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["goalTitle", "description"],
+  "properties": {
+    "goalTitle": { "type": "string" },
+    "personEmail": { "type": "string", "format": "email" },
+    "description": { "type": "string" },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "active", "done", "paused"]
+    }
+  }
+}

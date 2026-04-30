@@ -1,0 +1,38 @@
+{
+  "framework": "eos",
+  "mission": "Help homeowners get reliable, transparent service for every critical home system.",
+  "vision": "Become the most trusted home services platform in the region.",
+  "purpose": "Make home ownership feel less fragile.",
+  "bhag": "Serve 1 million homes by 2030.",
+  "values": [
+    {
+      "label": "Own the outcome",
+      "description": "We stay with the customer until the problem is actually solved."
+    },
+    {
+      "label": "Plain truth",
+      "description": "We explain what is happening clearly, especially when the news is hard."
+    },
+    {
+      "label": "Craft matters",
+      "description": "We do durable work and leave the home better than we found it."
+    }
+  ],
+  "principles": [
+    {
+      "label": "Write it down",
+      "description": "Important decisions, standards, and operating knowledge should be findable later."
+    }
+  ],
+  "goals": [
+    {
+      "title": "Improve first-visit resolution",
+      "description": "Raise first-visit resolution from 72% to 82% this quarter.",
+      "type": "rock",
+      "quarter": "2026-Q2",
+      "status": "finalized",
+      "targetValue": 82,
+      "targetUnit": "percent"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hipulse.ai/schemas/operating-system.schema.json",
+  "title": "Pulse Operating System",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["framework", "values", "goals"],
+  "properties": {
+    "framework": {
+      "type": "string",
+      "enum": ["okr", "eos", "v2mom", "hybrid", "other"]
+    },
+    "mission": { "type": "string" },
+    "vision": { "type": "string" },
+    "purpose": { "type": "string" },
+    "bhag": { "type": "string" },
+    "paintedPicture": { "type": "string" },
+    "values": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/value" }
+    },
+    "principles": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/principle" }
+    },
+    "goals": {
+      "type": "array",
+      "items": { "$ref": "goal.schema.json" }
+    }
+  },
+  "$defs": {
+    "value": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "description"],
+      "properties": {
+        "label": { "type": "string" },
+        "description": { "type": "string" }
+      }
+    },
+    "principle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "description"],
+      "properties": {
+        "label": { "type": "string" },
+        "description": { "type": "string" }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Field Service Playbook",
+    "storeType": "notion",
+    "url": "https://example.com/notion/field-service-playbook",
+    "domain": "operations",
+    "description": "Dispatch, technician standards, escalation paths, and service quality expectations."
+  },
+  {
+    "title": "Customer Promise",
+    "storeType": "google_docs",
+    "url": "https://example.com/docs/customer-promise",
+    "domain": "company",
+    "description": "Plain-language description of what customers should expect from every visit."
+  }
+]

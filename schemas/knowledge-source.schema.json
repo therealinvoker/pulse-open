@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hipulse.ai/schemas/knowledge-source.schema.json",
+  "title": "Pulse Knowledge Source",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "storeType"],
+  "properties": {
+    "title": { "type": "string" },
+    "storeType": {
+      "type": "string",
+      "enum": ["google_docs", "confluence", "notion", "mcp", "url", "other"]
+    },
+    "url": { "type": "string", "format": "uri" },
+    "mcpServer": { "type": "string" },
+    "domain": { "type": "string" },
+    "description": { "type": "string" }
+  }
+}

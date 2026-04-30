@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hipulse.ai/schemas/goal.schema.json",
+  "title": "Pulse Goal",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "status"],
+  "properties": {
+    "title": { "type": "string" },
+    "description": { "type": "string" },
+    "type": {
+      "type": "string",
+      "enum": ["okr", "kpi", "rock", "initiative"]
+    },
+    "quarter": { "type": "string" },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "finalized", "active", "done", "archived"]
+    },
+    "targetValue": { "type": ["number", "string"] },
+    "targetUnit": { "type": "string" }
+  }
+}
